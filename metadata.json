@@ -1,0 +1,6 @@
+{
+  "name": "Wild Island",
+  "description": "Offline-capable 3D open-world island exploration game built with Three.js, Rapier physics, and PWA caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
